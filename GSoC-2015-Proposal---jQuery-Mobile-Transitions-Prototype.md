@@ -58,3 +58,5 @@ Through Google Summer of Code I seek to learn about how things work behind the c
 * I built a basic MP4 player using jQuery, HTML and CSS. [(link)](https://github.com/kakul/HTML5-Video-Player)
 * I built an XMPP based chat using Strophe library that connects through BOSH to ejabberd server.[(link)](https://github.com/kakul/XMPP-Chat)
 * I have organized many online events in college where I have built dynamic websites.
+* I participated in Microsoft HackCon (A CTF-style hacking event) in 2014 and qualified for final round organized at Microsoft India Development Center, Hyderabad.
+* I participated in In-CTF 2015 (an inter-college event by Amrita University) where our team finished 2nd out of 214 registered teams in the qualifier round. The final round is yet be organized.
