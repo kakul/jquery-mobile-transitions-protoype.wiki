@@ -9,7 +9,7 @@
 * **Time-zone:** +5:30
 
 ### Summary
- [jQuery Mobile](http://jquerymobile.com/) transitions have been built using CSS keyframe animations. But it  is a less than ideal solution many of the use cases. The project aims to implement a prototype animation  module written natively in JavaScript based on [jQuery](http://jquery.com/)'s animate module. Also perform  various kinds of performance testing and aim compatibility over a large number of devices.
+ [jQuery Mobile](http://jquerymobile.com/) transitions have been built using CSS keyframe animations. But it  is a less than ideal solution many of the use cases. The project aims to implement a prototype animation  module written in JavaScript based on [jQuery](http://jquery.com/)'s animate module. Also perform  various kinds of performance testing and aim for compatibility over a large number of devices.
 
 ### Issues with the use of CSS3 transitions
 *  Smoothness of CSS3 animations is largely dependent on the hardware and the browser specs of a mobile device
