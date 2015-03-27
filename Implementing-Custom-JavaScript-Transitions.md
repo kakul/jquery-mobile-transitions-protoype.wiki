@@ -53,7 +53,7 @@ Extending the jquery prototype to make custom animation declaration simpler
 
 A transition can be simply executed using the following code:
 
-    $("#popupBasic").runTransition(
+    $("#popupBasic").animateCustom(
         "fade", {
             mode:"show",
             duration:1000,
