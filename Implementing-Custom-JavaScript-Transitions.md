@@ -66,7 +66,7 @@ A transition can be simply executed using the following code:
 
 Major tasks to be done:
 
-* pre-animation cleanup
+* pre animation cleanup
 * post animation cleanup
 * serial and concurrent transitions
 * handling of events associated with page or dialog transitions
