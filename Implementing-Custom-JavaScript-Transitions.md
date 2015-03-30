@@ -72,3 +72,4 @@ Major tasks to be done:
 * handling of events associated with page or dialog transitions
 * deprecation of non essential functions
 * fallback handling
+* interaction with popup and page navigation code
