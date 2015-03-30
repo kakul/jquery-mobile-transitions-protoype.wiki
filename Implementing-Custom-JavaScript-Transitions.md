@@ -70,5 +70,5 @@ Major tasks to be done:
 * post animation cleanup
 * serial and concurrent transitions
 * handling of events associated with page or dialog transitions
-* depracation of non essential functions
+* deprecation of non essential functions
 * fallback handling
