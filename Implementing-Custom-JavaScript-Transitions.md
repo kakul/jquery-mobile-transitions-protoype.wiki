@@ -2,7 +2,7 @@ Here a few tweaks that I made in the code referring to jquery-ui effects impleme
 
 An object is declared to hold the custom animation effect definitions. The function `_defineTransition` adds the required function definition to the `effects` object.
 
-    (function($){
+    (function ($){
  	    
             
 	    $.mobile.effects = {}; 
@@ -24,7 +24,7 @@ Here I consider the fade animation of the jquery-ui as an example and add its de
         $.mobile._defineTransition( "fade", function( element, options, callback ) {
         
             var show = options.mode === "show";
-            $(element)
+            $( element )
                 .css( "opacity", show ? 0 : 1 )
                 .animate( {
                     opacity : show ? 1 : 0
@@ -43,11 +43,11 @@ Extending the jquery prototype to make custom animation declaration simpler
 
     $.fn.extend({
 
-       animateCustom: function(name,options,callback){
+       animateCustom: function( name, options, callback){
         
-        if ( name === "fade"){
+        if ( name === "fade" ){
 
-            $.mobile.effects.fade(this,options,callback);
+            $.mobile.effects.fade( this, options, callback );
         }
     });
 
