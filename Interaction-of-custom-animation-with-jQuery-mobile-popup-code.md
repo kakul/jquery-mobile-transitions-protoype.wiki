@@ -1,0 +1,29 @@
+This lists out some of the useful sections of the popup.js file that would be needed for implementation of JavaScript transitions
+
+    $.widget( "mobile.popup", {
+        options: {
+            ...
+            transition: "none",
+            ...
+        },
+        
+        _create: function() {
+            ...
+            $.extend( this, {
+                ...
+                _fallbackTransition: "",
+                _currentTransition: false,
+                ...
+            });
+            ...
+            if ( currentOptions.enhanced ) {
+                ...
+            } else {
+                ...
+                this._applyTransition( currentOptions.transition ); //this triggers the CSS transition
+            }
+            ...
+        },
+        
+
+
